@@ -78,7 +78,8 @@ httpd.serve_forever()
 ## OUTPUT:
 ![Alt text](output1.png)
 
-![Alt text](output2.png)
+<img width="1897" height="1003" alt="Screenshot 2026-12-09 181908" src="https://github.com/user-attachments/assets/b6daea16-8e1e-4e22-b035-dc5c0ccd7867" />
+
 
 
 
